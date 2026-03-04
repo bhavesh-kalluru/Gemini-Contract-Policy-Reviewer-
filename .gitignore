@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual env
+.venv/
+venv/
+
+# Env secrets
+.env
+
+# Streamlit cache
+.streamlit/cache/
+
+# OS files
+.DS_Store

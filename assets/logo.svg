@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="120" viewBox="0 0 420 120">
+<defs>
+  <linearGradient id="g" x1="0" x2="1">
+    <stop offset="0" stop-color="#7C3AED"/>
+    <stop offset="1" stop-color="#38BDF8"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="0" width="420" height="120" rx="22" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.10)"/>
+<path d="M70 30 L95 40 L95 70 C95 85 82 96 70 100 C58 96 45 85 45 70 L45 40 Z" fill="url(#g)"/>
+<text x="120" y="58" font-size="26" fill="#E8EAF6" font-family="Arial" font-weight="700">DocShield AI</text>
+<text x="120" y="84" font-size="14" fill="rgba(232,234,246,0.75)" font-family="Arial">Gemini-powered contract & policy reviewer</text>
+</svg>
